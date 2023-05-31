@@ -1,0 +1,6 @@
+{
+  "extends": "@callstack/eslint-config/react",
+  "env": {
+    "browser": true
+  }
+}

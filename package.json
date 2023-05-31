@@ -1,0 +1,23 @@
+{
+  "name": "training-intro-to-react",
+  "private": true,
+  "description": "Welcome to the Intro to React training!",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "gatsby build",
+    "start": "gatsby develop",
+    "lint": "eslint .",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean",
+    "test": "echo \"Write tests! -> https://github.com/callstack/react-native-testing-library\" && exit 1"
+  },
+  "dependencies": {
+    "gatsby": "^2.24.54",
+    "react": "^16.12.0",
+    "react-dom": "^16.12.0"
+  },
+  "devDependencies": {
+    "@callstack/eslint-config": "^10.0.1",
+    "eslint": "^7.9.0"
+  }
+}
