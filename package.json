@@ -1,23 +1,24 @@
 {
-  "name": "training-intro-to-react",
+  "name": "intro-to-react",
   "private": true,
-  "description": "Welcome to the Intro to React training!",
-  "version": "1.0.0",
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "build": "gatsby build",
-    "start": "gatsby develop",
+    "dev": "vite",
+    "build": "vite build",
     "lint": "eslint .",
-    "serve": "gatsby serve",
-    "clean": "gatsby clean",
-    "test": "echo \"Write tests! -> https://github.com/callstack/react-native-testing-library\" && exit 1"
+    "preview": "vite preview"
   },
   "dependencies": {
-    "gatsby": "^2.24.54",
-    "react": "^16.12.0",
-    "react-dom": "^16.12.0"
+    "@vitejs/plugin-react": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "vite": "^4.3.9"
   },
   "devDependencies": {
-    "@callstack/eslint-config": "^10.0.1",
-    "eslint": "^7.9.0"
+    "@callstack/eslint-config": "^13.0.2",
+    "@types/react": "^18.0.37",
+    "@types/react-dom": "^18.0.11",
+    "eslint": "^8.41.0"
   }
 }
