@@ -3,9 +3,9 @@
 ### 1. Hello world
 
 * Checkout to `01-hello-world`
-* Run `yarn` and `yarn start`
-* The website will be running in http://localhost:8000 
-* You only need to modify `pages/index.js`
+* Run `yarn` and `yarn dev`
+* The website will be running in http://127.0.0.1:5174/
+* You only need to modify `src/pages/App.jsx`
 * Generate the following syntax using `React.createElement` to render a “Hello world” text:
 
 ```html
@@ -24,7 +24,10 @@
 
 * Refactor your “Hello world” to use JSX, className and CSS
 * Create a CSS file in `src/styles/index.css`
-* Uncomment the content of `gatsby-browser.js`
+* import `index.css` to `App.jsx`
+    ```js
+    import "../styles/index.css";
+    ```
 * Let’s change the text to be “TV Shows”
 * See the design inspiration:
 
@@ -40,7 +43,7 @@
 
 ### 3. TV Shows list
 
-* Add the `show.json` file inside the `static/` folder
+* Add the `show.json` file inside the `src/assets/` folder
 * Create a `components` folder inside `src/`
 * Create a `ShowsList` component and a `ShowItem` component
 * Sort the list by name
@@ -91,7 +94,7 @@
 
 ### 6. Theming
 * Add `yarn react-helmet`
-* In your `pages/index.js`, in order to be able to change the body css class dynamically add:
+* In your `pages/App.jsx`, in order to be able to change the body css class dynamically add:
 ```js
 <>
    <Helmet
@@ -121,7 +124,7 @@
 * Fetch data from the server we created in *Intro into modern JavaScript*
 * First of all, we need to add the following (for CORS) into our server (`06.complete.js`):
 ```js
-res.header("Access-Control-Allow-Origin", "http://localhost:8000")
+res.header("Access-Control-Allow-Origin", "http://127.0.0.1:5174/")
    .header("Access-Control-Allow-Headers", "Origin, X-Requested-With, Content-Type, Accept")
 ```
 * Use the fetched data instead of the local `shows.json` file
