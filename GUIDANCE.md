@@ -5,7 +5,7 @@
 * Checkout to `01-hello-world`
 * Run `yarn` and `yarn dev`
 * You only need to modify `src/pages/App.jsx`
-* Generate the following syntax using JSX to render a “Hello world” text:
+* Use the following JSX to render a “Hello world” text:
 
 ```html
  <div>
