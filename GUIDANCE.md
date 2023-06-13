@@ -40,8 +40,8 @@
 ### 3. Add state
 
 * Update the `ShowItem` function component and add the state `isExpanded`
-* Show the first 8 words of the TV Show overview and a "+" button if `isExpaned = false`
-* Show the entire TV Show overview and a "-" button if `isExpaned = true`
+* Show the first 8 words of the TV Show overview and a "+" button if `isExpanded = false`
+* Show the entire TV Show overview and a "-" button if `isExpanded = true`
 * See the design inspiration:
 
 ![](./images/3.jpg)
@@ -71,7 +71,7 @@
 </details>
 
 ### 5. Theming
-* Add `yarn react-helmet`
+* Add `react-helmet` using `yarn add react-helmet`
 * In your `pages/App.jsx`, in order to be able to change the body css class dynamically add:
 ```js
 <>
@@ -98,14 +98,13 @@
 </details>
 
 ### 6. Fetching data
-* Fetch data from the server we created in *Intro into modern JavaScript*
-* First of all, we need to add the following API:
+* First of all, we need to add the following API constant:
 ```js
 const API = "https://training-tv-shows.fly.dev/";
 ```
 * Use the fetched data instead of the local `shows.json` file
-* Try to use hooks to implement your solution, an
-* Hint: feel free to set to use ```AbortController``` to clean up your fetch calls
+* Try to use hooks to implement your solution, and feel free to use ```AbortController``` to clean up your fetch calls.
+* Related APIs: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API, https://developer.mozilla.org/en-US/docs/Web/API/AbortController
 ---
 * Exercise branch: [06-fetching-data](../../tree/06-fetching-data)
 <details>
