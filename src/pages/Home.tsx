@@ -1,28 +1,19 @@
-import React, { useState } from "react";
+import React from "react";
 import Helmet from "react-helmet";
 import ShowList from "../components/ShowList";
-import shows from "../assets/shows.json";
 
 import { getClassFromTheme } from "../utils";
 import ThemeButton from "../components/ThemeButton";
-import { useTheme } from "../hooks";
+import { useTheme } from "../hooks/useTheme";
+import { useFetchShows } from "../hooks/useFetchShows";
+import { useSearchShows } from "../hooks/useSearchShows";
 
 import "../styles/index.css";
 
-shows.sort((a, b) => (a.name > b.name ? 1 : -1));
-
 function Home() {
   const { isDark } = useTheme();
-
-  const [input, setInput] = useState("");
-
-  const onSearchChange: React.ChangeEventHandler<HTMLInputElement> = (e) => {
-    setInput(e.target.value);
-  };
-
-  const data = shows.filter(
-    (s) => s.name.toLowerCase().search(input.toLowerCase()) !== -1
-  );
+  const { shows, isLoading } = useFetchShows("shows");
+  const { onSearchChange, value, shows: data } = useSearchShows(shows);
 
   return (
     <>
@@ -39,10 +30,10 @@ function Home() {
         <input
           className={getClassFromTheme("searchInput", isDark)}
           placeholder="Search for shows..."
-          value={input}
+          value={value}
           onChange={onSearchChange}
         />
-        <ShowList shows={data} />
+        {isLoading ? <p>Loading...</p> : <ShowList shows={data} />}
       </div>
     </>
   );

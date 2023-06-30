@@ -1,6 +1,6 @@
 import React from "react";
 import { getClassFromTheme } from "../utils";
-import { useTheme } from "../hooks";
+import { useTheme } from "../hooks/useTheme";
 
 function ThemeButton() {
   const { isDark, toggleThemeMode } = useTheme();

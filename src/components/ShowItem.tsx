@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { getClassFromTheme, getStarsRating } from "../utils";
 import { Show } from "../types";
-import { useTheme } from "../hooks";
+import { useTheme } from "../hooks/useTheme";
 
 interface Props {
   show: Show;
