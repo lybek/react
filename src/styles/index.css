@@ -1,8 +1,8 @@
 body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 16px;
-  color: #121212;
   margin: 0;
+  overflow-y: scroll;
 }
 
 h1 {
@@ -21,8 +21,22 @@ h3 {
   font-size: 1em;
 }
 
+.root {
+  background-color: #FFFFFF;
+  color: #121212;
+}
+
+.root--dark {
+  background-color: #282c35;
+  color: #FFFFFF;
+}
+
 .header {
+  display: flex;
+  flex-direction: row;
   border-bottom: 1px solid #DEDEDE;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .page {
@@ -52,6 +66,10 @@ h3 {
   color: #333333;
 }
 
+.showOverview--dark {
+  color: #a0a0a0
+}
+
 .linkButton {
   color: #0077cc;
   background: none;
@@ -69,6 +87,14 @@ h3 {
   color: #0095ff;
 }
 
+.linkButton--dark {
+  color: #79ecd8;
+}
+
+.linkButton--dark:hover {
+  color: #99ecde;
+}
+
 .searchInput {
   background-color: #e3e3e3;
   border: none;
@@ -79,4 +105,43 @@ h3 {
   padding: 0 24px;
   font-size: 1.2em;
   outline: none;
+}
+
+.searchInput--dark {
+  background-color: #34363e;
+  color: #FFFFFF;
+  caret-color: #FFFFFF;
+}
+
+.searchInput--dark::placeholder {
+  color: #a0a0a0
+}
+
+.themeButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-self: flex-end;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 8px;
+  border-radius: 20px;
+  background-color: #e3e3e3;
+  border: none;
+  cursor: pointer;;
+}
+
+.themeButton--dark {
+  background-color: #6e7383;
+}
+
+.themeButtonInner {
+  height: 20px;
+  width: 20px;
+  border-radius: 10px;
+  background-color: #282c35;
+}
+
+.themeButtonInner--dark {
+  background-color: #FFFFFF;
 }

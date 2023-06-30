@@ -7,3 +7,6 @@ export const getStarsRating = (rating: number) => {
 
   return "";
 };
+
+export const getClassFromTheme = (className: string, isDark: boolean) =>
+  `${className}${isDark ? ` ${className}--dark` : ""}`;

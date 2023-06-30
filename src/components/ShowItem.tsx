@@ -1,6 +1,7 @@
 import React, { useState } from "react";
-import { getStarsRating } from "../utils";
+import { getClassFromTheme, getStarsRating } from "../utils";
 import { Show } from "../types";
+import { useTheme } from "../hooks";
 
 interface Props {
   show: Show;
@@ -9,6 +10,7 @@ interface Props {
 export default function ShowItem({ show }: Props) {
   const { id, images, name, year, voteAverage, overview } = show;
 
+  const { isDark } = useTheme();
   const [isExpanded, setIsExpanded] = useState(false);
 
   const toggle = () => {
@@ -27,8 +29,11 @@ export default function ShowItem({ show }: Props) {
         <h2>{name}</h2>
         <h3>{year}</h3>
         <span>{getStarsRating(voteAverage)}</span>
-        <p className="showOverview">
-          <button className="linkButton" onClick={toggle}>
+        <p className={getClassFromTheme("showOverview", isDark)}>
+          <button
+            className={getClassFromTheme("linkButton", isDark)}
+            onClick={toggle}
+          >
             {`[${isExpanded ? "-" : "+"}]`}
           </button>
           <span>{` ${
