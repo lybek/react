@@ -4,7 +4,7 @@
 
 * Checkout to `01-hello-world`
 * Run `yarn` and `yarn dev`
-* You only need to modify `src/pages/App.jsx`
+* You only need to modify `src/pages/App.tsx`
 * Use the following JSX to render a “Hello world” text:
 
 ```html
@@ -72,7 +72,7 @@
 
 ### 5. Theming
 * Add `react-helmet` using `yarn add react-helmet`
-* In your `pages/App.jsx`, in order to be able to change the body css class dynamically add:
+* In your `pages/App.tsx`, in order to be able to change the body css class dynamically add:
 ```js
 <>
    <Helmet
