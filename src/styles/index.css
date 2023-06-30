@@ -68,3 +68,15 @@ h3 {
 .linkButton:hover {
   color: #0095ff;
 }
+
+.searchInput {
+  background-color: #e3e3e3;
+  border: none;
+  width: calc(100% - 48px);
+  margin-top: 36px;
+  height: 48px;
+  border-radius: 24px;
+  padding: 0 24px;
+  font-size: 1.2em;
+  outline: none;
+}

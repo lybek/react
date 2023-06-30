@@ -1,10 +1,12 @@
 import React from "react";
-import shows from "../assets/shows.json";
+import { Show } from "../types";
 import ShowItem from "./ShowItem";
 
-shows.sort((a, b) => (a.name > b.name ? 1 : -1));
+interface Props {
+  shows: Array<Show>;
+}
 
-export default function ShowList() {
+export default function ShowList({ shows }: Props) {
   return (
     <ul className="showList">
       {shows.map((show) => (
