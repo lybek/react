@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1668,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/f496cm9enuEsZkSPzCwnTESEK5s.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/f496cm9enuEsZkSPzCwnTESEK5s.jpg"
+    },
+    "name": "Friends",
+    "overview": "The misadventures of a group of friends as they navigate the pitfalls of work, life and love in Manhattan.",
+    "voteAverage": 8.2,
+    "year": 1994
+  },
+  {
+    "id": 1396,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/ggFHVNu6YYI5L9pCfOacjizRGt.jpg"
+    },
+    "name": "Breaking Bad",
+    "overview": "When Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
+    "voteAverage": 8.6,
+    "year": 2008
+  },
+  {
+    "id": 1418,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/ooBGRQBdbGzBxAVfExiO8r7kloA.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/ooBGRQBdbGzBxAVfExiO8r7kloA.jpg"
+    },
+    "name": "The Big Bang Theory",
+    "overview": "The Big Bang Theory is centered on five characters living in Pasadena, California: roommates Leonard Hofstadter and Sheldon Cooper; Penny, a waitress and aspiring actress who lives across the hall; and Leonard and Sheldon's equally geeky and socially awkward friends and co-workers, mechanical engineer Howard Wolowitz and astrophysicist Raj Koothrappali. The geekiness and intellect of the four guys is contrasted for comic effect with Penny's social skills and common sense.",
+    "voteAverage": 7.4,
+    "year": 2007
+  },
+  {
+    "id": 1402,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/qgjP2OrrX9gc6M270xdPnEmE9tC.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/qgjP2OrrX9gc6M270xdPnEmE9tC.jpg"
+    },
+    "name": "The Walking Dead",
+    "overview": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
+    "voteAverage": 7.8,
+    "year": 2010
+  },
+  {
+    "id": 66732,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg"
+    },
+    "name": "Stranger Things",
+    "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+    "voteAverage": 8.5,
+    "year": 2016
+  },
+  {
+    "id": 1412,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/gKG5QGz5Ngf8fgWpBsWtlg5L2SF.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/gKG5QGz5Ngf8fgWpBsWtlg5L2SF.jpg"
+    },
+    "name": "Arrow",
+    "overview": "Spoiled billionaire playboy Oliver Queen is missing and presumed dead when his yacht is lost at sea. He returns five years later a changed man, determined to clean up the city as a hooded vigilante armed with a bow.",
+    "voteAverage": 6.4,
+    "year": 2012
+  },
+  {
+    "id": 1100,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg"
+    },
+    "name": "How I Met Your Mother",
+    "overview": "Ted Mosby recounts to his son and daughter the events that led to his meeting their mother.",
+    "voteAverage": 8,
+    "year": 2005
+  },
+  {
+    "id": 19885,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/aguWVR8xNilvw7t4X03UvG1hRJr.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/aguWVR8xNilvw7t4X03UvG1hRJr.jpg"
+    },
+    "name": "Sherlock",
+    "overview": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London.",
+    "voteAverage": 8.4,
+    "year": 2010
+  },
+  {
+    "id": 1405,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/p4rx3FW14Ayx1dLHJQBqDGw9YiX.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/p4rx3FW14Ayx1dLHJQBqDGw9YiX.jpg"
+    },
+    "name": "Dexter",
+    "overview": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
+    "voteAverage": 8.1,
+    "year": 2006
+  },
+  {
+    "id": 1399,
+    "images": {
+      "mobile": "https://image.tmdb.org/t/p/w500/u3bZgnGQ9T01sWNhyveQz0wH0Hl.jpg",
+      "default": "https://image.tmdb.org/t/p/w342/u3bZgnGQ9T01sWNhyveQz0wH0Hl.jpg"
+    },
+    "name": "Game of Thrones",
+    "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
+    "voteAverage": 8.3,
+    "year": 2011
+  }
+]

@@ -1,11 +1,17 @@
 import React from "react";
+import ShowList from "../components/ShowList";
 
-function App() {
+import "../styles/index.css";
+
+function Home() {
   return (
-    <div>
-      <h1>Hello world!</h1>
+    <div className="page">
+      <div className="header">
+        <h1>TV Shows</h1>
+      </div>
+      <ShowList />
     </div>
   );
 }
 
-export default App;
+export default Home;
