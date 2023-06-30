@@ -71,7 +71,7 @@
 </details>
 
 ### 5. Theming
-* Add `react-helmet` using `yarn add react-helmet`
+* Add `react-helmet` using `yarn add react-helmet` and `yarn add -D @types/react-helmet`
 * In your `pages/App.tsx`, in order to be able to change the body css class dynamically add:
 ```js
 <>
