@@ -21,7 +21,7 @@
 
 ### 2. TV Shows list
 
-* Add the `show.json` file inside the `src/assets/` folder
+* See `shows.json` file inside the `src/assets/` folder
 * Create a `components` folder inside `src/`
 * Create a `ShowsList` component and a `ShowItem` component
 * Sort the list by name
